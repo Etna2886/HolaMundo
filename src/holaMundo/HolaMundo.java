@@ -8,6 +8,8 @@ public class HolaMundo {
 		System.out.println("Hola Mundo.");
 		Scanner teclado = new Scanner(System.in);
 		
+		System.out.println("nuevoBoton");
+		
 		teclado.nextLine();
 		teclado.close();
 		
